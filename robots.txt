@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eletrica-zeus.vercel.app/sitemap.xml

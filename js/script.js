@@ -151,7 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
      SCROLL REVEAL — anima seções ao entrar na tela
   ============================================================ */
   const revealTargets = document.querySelectorAll(
-    '.service-card, .work-card, .about__trust-item, .faq__item, .comparativo__col, .section__header'
+    '.service-card, .work-card, .about__trust-item, .faq__item, .comparativo__col, .section__header, .review-card, .avaliacoes__aggregate'
   );
 
   // Adiciona classe reveal
