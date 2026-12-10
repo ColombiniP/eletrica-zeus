@@ -1708,6 +1708,136 @@ button {
   100% { transform: scale(2); opacity: 0; }
 }
 
+/* ============================================================
+   AVALIAÇÕES NO GOOGLE
+============================================================ */
+.hero__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1.5rem;
+  color: var(--zeus-gray);
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color var(--transition);
+}
+
+.hero__rating:hover,
+.hero__rating:focus-visible {
+  color: var(--zeus-white);
+}
+
+.hero__rating-stars {
+  color: var(--color-primary);
+  letter-spacing: 0.12em;
+}
+
+.avaliacoes {
+  background: var(--color-bg);
+}
+
+.avaliacoes__aggregate {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.avaliacoes__stars {
+  color: var(--color-primary);
+  font-size: 1.75rem;
+  letter-spacing: 0.2em;
+  line-height: 1.2;
+}
+
+.avaliacoes__score {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-text);
+}
+
+.avaliacoes__count {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+}
+
+.avaliacoes__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.review-card {
+  background: var(--zeus-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: all var(--transition);
+}
+
+.review-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.review-card__stars {
+  color: var(--color-primary);
+  letter-spacing: 0.15em;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.review-card__quote {
+  flex: 1;
+  font-size: 1rem;
+  color: var(--color-text);
+  line-height: 1.7;
+}
+
+.review-card__no-text {
+  flex: 1;
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.review-card__author {
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.review-card__source {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.avaliacoes__ctas {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: var(--space-lg);
+}
+
+/* Variante outline para fundo claro (não usar btn--outline branco aqui) */
+.btn--outline-dark {
+  background: transparent;
+  color: var(--zeus-graphite);
+  border-color: rgba(16, 21, 28, 0.35);
+}
+
+.btn--outline-dark:hover,
+.btn--outline-dark:focus-visible {
+  border-color: var(--color-primary-dark);
+  color: var(--zeus-black);
+  background: rgba(251, 196, 43, 0.08);
+  transform: translateY(-2px);
+}
+
 /* Reveal on scroll */
 .reveal {
   opacity: 0;
